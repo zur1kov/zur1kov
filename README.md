@@ -1,12 +1,19 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" alt="Андрей · zur1kov — C++ / TypeScript" width="1000">
-</picture>
+<p align="center">
+  <img src="./assets/itmo.gif" width="100%" alt="A snowy night on the Neva in character art. ITMO University, the Peter and Paul Fortress and Gorkovskaya glow behind a passing boat and a lantern-lit bridge.">
+</p>
 
-Пишу инструменты для работы с C++ в VS Code.
+### Andrey · Saint Petersburg
 
-### Проекты
+**Software developer**<br>
+Python · C++ · Go · JavaScript · TypeScript
 
-- **[newcpp](https://github.com/zur1kov/newcpp)** · CLI для macOS, который создаёт однофайловый C++-проект с настройками сборки и отладки в VS Code.
-- **[cp-test-runner](https://github.com/zur1kov/vscode-extension)** · расширение VS Code для создания и запуска тестов для задач на C++.
+**[ITMO University](https://itmo.ru/)**<br>
+[Software Engineering](https://abit.itmo.ru/en/program/bachelor/software_engineering) · Year 1
+
+**Founder & CEO** · [vuzstat.ru](https://vuzstat.ru/)<br>
+University search and admissions data
+
+<p>
+  <a href="https://t.me/zurikov"><img src="./assets/zurikov.svg" alt="Telegram personal · @zurikov" width="148"></a>&nbsp;
+  <a href="https://t.me/int64code"><img src="./assets/int64code.svg" alt="Telegram work · @int64code" width="148"></a>
+</p>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="48" viewBox="0 0 148 48">
+<title>Telegram personal · @zurikov</title>
+<rect x=".5" y=".5" width="147" height="47" rx="7" fill="#18152d" stroke="#584376"/>
+<path d="M10 24 27 17Q29 16.5 28 19L25 32Q25 34 23 33L17 28 15 30V26L25 19.8 14 26 10 25Z" fill="#c4afff"/>
+<g font-family="Menlo,Consolas,monospace">
+  <text x="37" y="17" fill="#c4afff" font-size="11" letter-spacing=".8">personal</text>
+  <text x="37" y="35" fill="#f3f5ff" font-weight="600" font-size="14">@zurikov</text>
+</g>
+<path d="M128 18l8-8m-7 0h7v7" stroke="#c4afff" stroke-width="1.3" fill="none"/>
+</svg>
